@@ -21,6 +21,7 @@ body {
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
+    height:100vh;
 }
 
 .index-grid {
@@ -34,10 +35,10 @@ body {
     grid-auto-flow: row;
     grid-template-areas:
         ". . . . ."
-        "accessability accessability . right-bar right-bar"
+        "accessability accessability . . ."
+        ". .  welcome . ."
         ". . welcome right-bar right-bar"
-        ". . welcome right-bar right-bar"
-        ". . enter right-bar right-bar"
+        "left-box left-box enter right-bar right-bar"
         "left-box left-box cw right-bar right-bar"
         "left-box left-box cw right-bar right-bar"
         ". . . . ."
@@ -111,6 +112,7 @@ body {
     grid-area: cw;
     background-image: url('../bg-images/pixel-brick.png');
     border: 0.5rem outset rgb(67, 22, 33);
+    height: 90%;
 }
 
 .right-bar {
@@ -126,7 +128,7 @@ body {
     grid-area: left-box;
     margin: 1rem;
     margin-bottom: 0;
-    padding: 1rem;
+    padding: 2rem;
     background-image: url('../bg-images/teal-tile.jpeg');
 }
 
@@ -143,7 +145,23 @@ footer {
     border-width:  10px;
     border-style:  solid;
 }
+.button-grid {
+    justify-content: center;
+    display: grid;
+    gap: 1rem;
+    grid-template-areas: 
+    ". . ."
+    ". . ."
+    ". . ."
+    ". . .";
+}
+.punk-button {
+    margin: 2rem;
+}
+#mjoint {
+width: 100%;
 
+}
 @keyframes pulse {
             0% {
                 transform: scale(1);
@@ -155,3 +173,52 @@ footer {
                 transform: scale(1);
             }
         }
+
+@media (max-width: 1000px) {
+    .enter {
+        scale: 0.5;
+    }
+    .welcome {
+        scale: 0.8;
+        font-size: 50px;
+        margin-bottom: 2rem;
+    }
+    .cw {
+        scale: 0.75;
+    }
+    .right-bar {
+        margin-left: 0;
+    }
+    .left-box {
+        margin-right: 0;
+    }
+    .left {
+        scale: 0.5;
+        margin-left: -3rem;
+    }
+
+    .button-grid {
+        justify-content: center;
+        display: grid;
+        gap: 0.25rem;
+        grid-template-areas: 
+    " . . "
+    " . . "
+    " . . "
+    " . . "
+    " . . "
+    " . . "
+    " . . "
+    " . . "
+    " . . ";
+    }
+    .button {
+        scale: 0.75;
+        margin: -0.15rem;
+    }
+    .punk-button {
+        scale: 0.65;
+        margin: 1rem;
+    }
+
+}

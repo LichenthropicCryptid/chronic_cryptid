@@ -1,0 +1,74 @@
+
+html {
+    background-color:#130b0d;
+    color: #5b9b07;
+    cursor: url('../cursors/cursor.png'), auto;
+}
+
+a:hover {
+    cursor: url('../cursors/cursor-pink.png'), auto;
+}
+
+.dropdown {
+    position: relative;
+    width: fit-content;
+    box-shadow: 0px 2.5px 5px 1px #000000;
+    margin: 2.5rem;
+    border: 0.5rem outset #85006e2f;
+    border-radius: 0.5rem;
+}
+
+.dropbtn {
+    color: #5b9b07;
+    background-color: #110210;
+    width: 10rem;
+    font-size: 1rem;
+    border: none;
+    cursor: url('../cursors/cursor-pink.png'), auto;
+    border-radius: .05rem;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #110210;
+    min-width: 10rem;
+}
+
+.dropdown-content a {
+    color: #5b9b07;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    cursor: url('../cursors/cursor-pink.png'), auto;
+}
+
+.dropdown-content a:hover {
+    color: #061b00;
+    background-color: #0e0006;
+    text-shadow: 0 0 5px #e6ffe6,
+                 0 0 10px #62ff54,
+                 0 0 15px #d6ffc5,
+                 0 0 20px #49ff18,
+                 0 0 30px #49ff18,
+                 0 0 40px #49ff18,
+                 0 0 55px #49ff18,
+                 0 0 75px #49ff18;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.dropbtn:hover {
+    color: #061b00;
+    text-shadow: 0 0 5px #e6ffe6,
+                 0 0 10px #62ff54,
+                 0 0 15px #d6ffc5,
+                 0 0 20px #49ff18,
+                 0 0 30px #49ff18,
+                 0 0 40px #49ff18,
+                 0 0 55px #49ff18,
+                 0 0 75px #49ff18;
+    background-color: #0e0006;  
+}

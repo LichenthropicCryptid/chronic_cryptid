@@ -81,7 +81,7 @@ footer {
     gap: 15px;
 }
 
-.fan-page-nav {
+.shrine-page-nav {
     display: grid;
     grid-template-columns: 1fr 100px 1fr;
     grid-template-rows: 40px 40px 40px 40PX;
@@ -164,13 +164,13 @@ footer {
     background-image: url('../bg-images/pixel-brick.png');
 }
 
-.fan-articles {
+.shrine-articles {
     display: grid;
     grid-template-columns: 1fr 80% 1fr;
     grid-template-rows: 1fr 1fr 1fr;
 }
 
-.fanpage-article {
+.shrine-article {
     box-shadow: 0px 0px 30px 9px #1a0707;
     border: 2.5px outset #585858;
     border-radius: 10px;
